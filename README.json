@@ -19,7 +19,7 @@
             "open_issues": 327,
             "owner": "enso-org",
             "repo": "enso",
-            "stars": 7441,
+            "stars": 7440,
             "topics": [
               "compiler",
               "enso",
@@ -49,8 +49,8 @@
             "id": 35164952,
             "language": "Haskell",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-29T17:50:32Z",
-            "open_issues": 60,
+            "last_commit": "2026-12-02T21:43:49Z",
+            "open_issues": 58,
             "owner": "unisonweb",
             "repo": "unison",
             "stars": 6808,
@@ -80,7 +80,7 @@
             "open_issues": 0,
             "owner": "samuelmtimbo",
             "repo": "unit",
-            "stars": 4925,
+            "stars": 4926,
             "topics": [
               "dataflow-programming",
               "functional-programming",
@@ -134,11 +134,11 @@
             "id": 2209077,
             "language": "JetBrains MPS",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T17:06:44Z",
+            "last_commit": "2026-12-02T21:06:34Z",
             "open_issues": 6,
             "owner": "JetBrains",
             "repo": "MPS",
-            "stars": 1671,
+            "stars": 1672,
             "topics": [
               "domain-specific-language",
               "dsl"
@@ -186,8 +186,8 @@
             "id": 80174692,
             "language": "Reason",
             "license": "MIT",
-            "last_commit": "2026-12-01T17:16:00Z",
-            "open_issues": 571,
+            "last_commit": "2026-12-02T22:22:13Z",
+            "open_issues": 624,
             "owner": "hazelgrove",
             "repo": "hazel",
             "stars": 1202,
@@ -333,7 +333,7 @@
             "id": 386258665,
             "language": "Gleam",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T19:57:39Z",
+            "last_commit": "2026-12-02T17:53:27Z",
             "open_issues": 2,
             "owner": "CrowdHailer",
             "repo": "eyg-lang",
@@ -854,7 +854,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T17:17:54.734Z",
+    "last_updated": "2026-12-02T22:39:17.248Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of projectional and structural editors",
